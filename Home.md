@@ -1,0 +1,2 @@
+# Ara engine
+Welcome to the Ara engine! It is a powerful 3D engine designed to create various scenes, games and programs in [TIC-80](https://github.com/nesbox/TIC-80). This engine provides many features, such as working with vectors, matrices, creating objects, etc. It was created as a more powerful alternative to the [unitic 3D engine](https://github.com/hanamileh-DEV/Unitic_3D_engine), however you can choose it at will (check out the comparison page for more information). More detailed information can be found on this wiki!
